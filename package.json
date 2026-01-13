@@ -1,0 +1,18 @@
+{
+  "name": "token-verify-att",
+  "version": "1.0.5",
+  "private": false,
+  "description": "Libreria para verificar tokens de autenticación",
+  "main": "index.js",
+  "keywords": [
+    "token",
+    "verificación",
+    "autenticación",
+    "seguridad"
+  ],
+  "author": "LJMS",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  }
+}
