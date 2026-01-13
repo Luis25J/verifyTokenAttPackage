@@ -4,7 +4,7 @@ realiza transacciones del token, especificamente valida en cache si ya existe un
 
 
 ## Instalación 🚀
-Instrucciones paso a paso para poner el proyecto en marcha. 
+Instrucciones paso a paso para poner el proyecto en marcha.
 
 
 
