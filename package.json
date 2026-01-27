@@ -1,6 +1,6 @@
 {
   "name": "token-verify-att",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "private": false,
   "description": "Libreria para verificar tokens de autenticación",
   "main": "index.js",

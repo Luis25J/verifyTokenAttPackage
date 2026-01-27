@@ -11,25 +11,18 @@ Instrucciones paso a paso para poner el proyecto en marcha.
 # instalar la dependencia token-verify-att
 npm install token-verify-att
 
-# Instalar la dependencia axios
-npm install axios
-
-# Instalar la dependencia node-cache
-npm install node-cache
-
-
 
 # Request ejemplo
 ```json
 {
-    "URL_service_auth": "URL de creacion de token",
-    "URL_service_revoke": "URL de revocacion de token",
-    "client_id": "id del cliente",
-    "client_secret": "secret del cliente",
-    "grant_type": "client_credentials",
-    "token_key" : "authToken (llave de token cache)",
-    "exp_key": "expires_at",
-    "exp_time": ""
+    "url_service_auth": "https://gateway-am-uat.mx.att.com:8243/CustomToken/2.0.0/oauth2/token",
+    "client_id": "SkO#######",
+    "client_secret": "4ovlZx#######",
+    "grant_type": "password",
+    "username": "att.userAtt#######",
+    "password": "D0O42UBqkN2CyIjOs#########",
+    "token_key" : "authToken",
+    "exp_key": "expires_at"
 }
 ```
 
@@ -38,9 +31,10 @@ npm install node-cache
 ```json
 {
     "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30",
-    "expires_at": 1768006225734,
     "expires_in": 3600,
+    "expires_at": 1769552819059,
     "token_type": "Bearer",
     "scope": "default"
 }
+
 ```
